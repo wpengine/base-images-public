@@ -2,8 +2,8 @@ FROM google/cloud-sdk
 
 ENV OS=linux
 ENV ARCH=amd64
-ENV TERRAFORM_VERSION=1.14.7
-ENV TERRAFORM_SHA256SUM=e8bbcefea8015156e04e2a325cde37a0b2fb761728bda548e2fe3b8ad7c18c96
+ENV TERRAFORM_VERSION=1.17.3
+ENV TERRAFORM_SHA256SUM=c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510
 ENV TERRAFORM_URL=https://releases.hashicorp.com/terraform/${TERRAFORM_VERSION}/terraform_${TERRAFORM_VERSION}_${OS}_${ARCH}.zip
 
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y unzip jq
